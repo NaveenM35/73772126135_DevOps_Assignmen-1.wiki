@@ -49,7 +49,7 @@
 
 ## Branch Protection rules
 
-![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/ee6b588a-e9e1-4c4d-b15d-d19e882fca31)
+![Screenshot (17)](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/d084c95c-ff45-412d-adf1-e0af3e18e49f)
 
 
 
