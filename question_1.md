@@ -27,7 +27,7 @@
 
 ## git status - This command is used to view the status of the files(Staged,unstaged,modified..).
 
-![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/e66a5b50-e8a6-4500-b34f-6f61b3b17763)
+![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/56cde979-2b7f-4d48-b58d-307c918f0189)
 
 ## git reset - This command is used to reset the changes that are after a commit.
 
@@ -42,13 +42,6 @@
 
 ![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/4c1b3cae-92e6-4322-af06-0892708e29ff)
 
-## Branching - git branch
-
-![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/656e0c5e-cff4-46ac-8180-1aabf982bc0a)
-
-## git checkout - Used to move the haed from one branch to another.
-
-![image](https://github.com/NaveenM35/73772126135_DevOps_Assignmen-1/assets/158243775/4a7778c0-f722-4705-8ed6-261ad8eb575d)
 
 ## Merging and Merge conflicts
 
